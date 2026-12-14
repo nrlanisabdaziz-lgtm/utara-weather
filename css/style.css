@@ -1,0 +1,137 @@
+/* =========================================
+   UTARA WEATHER - BASE PROJECT STYLES
+   Branch 01: Project Setup
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --purple-dark: #4b287f;
+    --purple-main: #8b5bd6;
+    --purple-light: #eadcff;
+    --lavender-bg: #f7f1ff;
+    --white: #ffffff;
+    --text-main: #302044;
+    --text-muted: #746781;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-main);
+    background: linear-gradient(135deg, #f4eaff 0%, #eee2ff 48%, #fff8ff 100%);
+}
+
+.site-header {
+    width: 100%;
+    padding: 18px 6%;
+    background: rgba(255, 255, 255, 0.88);
+    border-bottom: 1px solid rgba(139, 91, 214, 0.18);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--purple-dark);
+    text-decoration: none;
+}
+
+.brand-icon {
+    font-size: 2.2rem;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.brand-text strong {
+    font-size: 1.35rem;
+}
+
+.brand-text small {
+    color: var(--text-muted);
+    font-size: 0.82rem;
+}
+
+.setup-message {
+    width: min(760px, 88%);
+    margin: auto;
+    padding: 64px 24px;
+    text-align: center;
+}
+
+.eyebrow {
+    margin-bottom: 14px;
+    color: var(--purple-main);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+.setup-message h1 {
+    margin-bottom: 16px;
+    color: var(--purple-dark);
+    font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+.setup-message h1 span {
+    color: var(--purple-main);
+}
+
+.setup-message > p:not(.eyebrow) {
+    max-width: 620px;
+    margin: 0 auto;
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.setup-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 28px;
+    padding: 12px 18px;
+    color: var(--purple-dark);
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid var(--purple-light);
+    border-radius: 999px;
+    font-size: 0.9rem;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    background: #36a66b;
+    border-radius: 50%;
+}
+
+.site-footer {
+    padding: 18px 6%;
+    color: var(--text-muted);
+    text-align: center;
+    font-size: 0.82rem;
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        padding: 15px 5%;
+    }
+
+    .setup-message {
+        padding: 48px 10px;
+    }
+
+    .setup-status {
+        font-size: 0.8rem;
+    }
+}
